@@ -2,6 +2,13 @@
 
 ***
 
+## 参考URL
+
+- https://qiita.com/12345/items/64f4372fbca041e949d0
+
+
+***
+
 ## 日本語化
 
 - 拡張機能 - Japanese Language Pack for Visual Studio Codeをインストール
